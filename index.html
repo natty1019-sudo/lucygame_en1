@@ -312,6 +312,11 @@ h1{font-weight:600;letter-spacing:.01em}
 .blank u{border-bottom-color:#c0788a;color:#d9aab5}
 .qn{color:#a08a78}
 .fx .coin{width:1em;height:1em}
+
+/* 視窗內容太長時：可以捲動，按鈕固定在底部 */
+.ov{overflow-y:auto;-webkit-overflow-scrolling:touch}
+.ov .box{max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.ov .box>.btns{position:sticky;bottom:-24px;margin-bottom:-24px;padding:12px 0 16px;background:inherit;z-index:2;box-shadow:0 -10px 12px -10px #0003}
 </style>
 </head>
 <body>
